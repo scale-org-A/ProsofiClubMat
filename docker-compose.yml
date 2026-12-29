@@ -1,0 +1,12 @@
+clubmatbackend:
+    build: ./backend
+    links:
+      - clubmatdb
+    ports:
+      - 80:80
+clubmatdb:
+    build: ./db
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+    ports:
+      - 3306:3306
